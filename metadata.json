@@ -1,0 +1,6 @@
+{
+  "name": "Mushaf Al-Madinah",
+  "description": "Authentic 604-page Medina Mushaf Quran reader supporting Hafs, Warsh, and Qaloon narrations with matched King Fahd Complex scripts, renowned reciters, Arabic search, and full offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
